@@ -6,7 +6,7 @@ import shutil
 from pathlib import Path
 
 SOURCE_FOLDER = Path("")
-DEST_FOLDER   = Path("")
+DEST_FOLDER = Path("")
 BASE_KEYS_FILE = Path("")
 
 base_keys = BASE_KEYS_FILE.read_text().splitlines()
