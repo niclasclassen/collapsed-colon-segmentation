@@ -602,12 +602,6 @@ if __name__ == "__main__":
 
     for file, subject, position in files_info:
         sub_pos_key = subject + "_pos-" + position
-        if sub_pos_key in exclusion_list or int(subject) <= 444 or int(subject) >= 551:
-            print(
-                f"Skipping excluded subject-position: {sub_pos_key} or already processed",
-                flush="True",
-            )
-            continue
         try:
             print(f"Processing {subject} - {position}")
             raw_image_path = os.path.join(folder_path, file)
